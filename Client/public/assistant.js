@@ -69,7 +69,7 @@
   // ─── Load Assistant Config ────────────────────────────────
   const loadAssistant = async () => {
     try {
-      const res = await fetch(`http://localhost:8000/api/assistant/config/${userId}`);
+      const res = await fetch(`https://ai-assistant-for-website-2.onrender.com/api/assistant/config/${userId}`);
       const data = await res.json();
       if (data) {
         assistantConfig = data.user;
@@ -152,7 +152,7 @@
       try {
         status.textContent = "Thinking...";
 
-        const res = await fetch("http://localhost:8000/api/assistant/ask", {
+        const res = await fetch("https://ai-assistant-for-website-2.onrender.com/api/assistant/ask", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ message: text, userId }),
