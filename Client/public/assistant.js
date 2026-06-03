@@ -9,7 +9,7 @@
   // ─── Load CSS ─────────────────────────────────────────────
   const link = document.createElement("link");
   link.rel = "stylesheet";
-  link.href = "http://localhost:5173/assistant.css";
+  link.href = "https://ai-assistant-for-website-3.onrender.com/assistant.css";
   document.head.appendChild(link);
 
   // ─── Create Popup ─────────────────────────────────────────
@@ -44,7 +44,7 @@
 
       <div class="shifra-bottom">
         <button class="shifra-mic" aria-label="Start voice input">
-          <img src="http://localhost:5173/mic.svg" alt="" class="shifra-mic-icon" />
+          <img src="https://ai-assistant-for-website-3.onrender.com/mic.svg" alt="" class="shifra-mic-icon" />
         </button>
       </div>
     </div>
@@ -55,7 +55,7 @@
   const button = document.createElement("button");
   button.className = `shifra-btn theme-${defaultTheme}`;
   button.setAttribute("aria-label", "Open Shifra AI assistant");
-  button.innerHTML = `<img src="http://localhost:5173/logo.png" alt="" />`;
+  button.innerHTML = `<img src="https://ai-assistant-for-website-3.onrender.com/logo.png" alt="" />`;
   document.body.appendChild(button);
 
   // ─── Toggle Popup ─────────────────────────────────────────
