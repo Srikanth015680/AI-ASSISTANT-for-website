@@ -15,7 +15,7 @@ const privateCors =
   cors({
 
     origin: [
-      "http://localhost:5173"
+      "https://ai-assistant-for-website-3.onrender.com"
     ],
 
     credentials: true
